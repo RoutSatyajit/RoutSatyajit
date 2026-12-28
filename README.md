@@ -4,12 +4,14 @@
 
 <p align="center">
   <a href="https://www.softwaretester.site"><img src="https://img.shields.io/badge/TestPro-softwaretester.site-0F4C4C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="TestPro website" /></a>
+  <a href="https://www.linkedin.com/in/satyajit-rout-59b082203/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/ISTQB-Certified%20Tester-1F6FEB?style=for-the-badge" alt="ISTQB Certified Tester" />
   <img src="https://img.shields.io/badge/Based%20in-Bengaluru-FF9933?style=for-the-badge" alt="Based in Bengaluru" />
 </p>
 
 ## 👋 About me
 
-I'm a **QA Lead and SDET with 10+ years in software testing**, most recently as a Senior Lead at Girmiti Software in Bengaluru.
+I'm an **ISTQB-certified QA Lead and SDET with 9+ years in software testing**, currently a Senior Software Test Engineer at Girmiti Software in Bengaluru.
 
 I test products for a living, and I build them too: end-to-end, from the idea to a live product with real users.
 
@@ -67,4 +69,4 @@ I test products for a living, and I build them too: end-to-end, from the idea to
 
 ## 📫 Let's connect
 
-Hiring for QA or SDET, running a testing community, or want TestPro for your college? Reach me through **[softwaretester.site](https://www.softwaretester.site)**, or open an issue on any of my repositories.
+Hiring for QA or SDET, running a testing community, or want TestPro for your college? Message me on **[LinkedIn](https://www.linkedin.com/in/satyajit-rout-59b082203/)**, or try the platform at **[softwaretester.site](https://www.softwaretester.site)**.

@@ -13,11 +13,11 @@
 
 I'm an **ISTQB-certified QA Lead and SDET with 9+ years in software testing**, currently a Senior Software Test Engineer at Girmiti Software in Bengaluru.
 
-I test products for a living, and I build them too: end-to-end, from the idea to a live product with real users.
+I test products for a living, and in my free time I build them too, mostly with AI: end-to-end, from the idea to a live product with real users.
 
 - 🧪 I design **test automation frameworks** for web, API and Android: Playwright, Appium, Pytest and CI/CD
 - 🚀 I ship **full-stack products** with Python, Django REST, React and TypeScript, using AI where it really helps
-- 🌏 I'm building **[TestPro](https://www.softwaretester.site)** to help testers across India learn, prepare and get hired, for free
+- 🌏 Out of my love for AI, I built **[TestPro](https://www.softwaretester.site)** as a side project: a free platform that helps testers across India learn and grow
 
 ## 🚀 What I'm building
 
@@ -69,4 +69,4 @@ I test products for a living, and I build them too: end-to-end, from the idea to
 
 ## 📫 Let's connect
 
-Hiring for QA or SDET, running a testing community, or want TestPro for your college? Message me on **[LinkedIn](https://www.linkedin.com/in/satyajit-rout-59b082203/)**, or try the platform at **[softwaretester.site](https://www.softwaretester.site)**.
+Love talking about testing, automation and AI in QA. Say hi on **[LinkedIn](https://www.linkedin.com/in/satyajit-rout-59b082203/)**, or try the platform at **[softwaretester.site](https://www.softwaretester.site)**.

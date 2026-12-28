@@ -15,7 +15,7 @@ I test products for a living, and I build them too: end-to-end, from the idea to
 
 - 🧪 I design **test automation frameworks** for web, API and Android: Playwright, Appium, Pytest and CI/CD
 - 🚀 I ship **full-stack products** with Python, Django REST, React and TypeScript, using AI where it really helps
-- 🇮🇳 I'm building **[TestPro](https://www.softwaretester.site)** to help testers across India learn, prepare and get hired, for free
+- 🌏 I'm building **[TestPro](https://www.softwaretester.site)** to help testers across India learn, prepare and get hired, for free
 
 ## 🚀 What I'm building
 

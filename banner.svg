@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Satyajit Rout, QA Lead and SDET, builder of TestPro">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B3B3B"/>
+      <stop offset="0.55" stop-color="#0F4C4C"/>
+      <stop offset="1" stop-color="#16706A"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <style>
+      .t{font-family:'Segoe UI',Inter,Arial,sans-serif}
+      .m{font-family:'JetBrains Mono',Consolas,Menlo,monospace}
+      .blink{animation:b 1.1s steps(1) infinite}
+      @keyframes b{50%{opacity:0}}
+      .pass{animation:p 6s ease-in-out infinite}
+      @keyframes p{0%,15%{opacity:0;transform:translateY(6px)}25%,90%{opacity:1;transform:translateY(0)}100%{opacity:0}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <circle cx="1080" cy="40" r="150" fill="#FF9933" fill-opacity="0.12"/>
+  <circle cx="1130" cy="260" r="90" fill="#3DDC97" fill-opacity="0.10"/>
+
+  <text x="60" y="92" class="t" font-size="20" font-weight="600" fill="#3DDC97" letter-spacing="4">QA LEAD · SDET · PRODUCT BUILDER</text>
+  <text x="58" y="160" class="t" font-size="62" font-weight="800" fill="#ffffff">Satyajit Rout</text>
+  <text x="60" y="206" class="t" font-size="24" fill="#CFEDE6">10+ years breaking software, so users never have to.</text>
+  <text x="60" y="246" class="t" font-size="20" fill="#FFC857">Building TestPro, a free career platform for testers in India → softwaretester.site</text>
+
+  <g transform="translate(800,92)">
+    <rect width="340" height="150" rx="12" fill="#06201F" fill-opacity="0.75" stroke="#ffffff" stroke-opacity="0.15"/>
+    <circle cx="20" cy="18" r="5" fill="#FF6B6B"/><circle cx="38" cy="18" r="5" fill="#FFC857"/><circle cx="56" cy="18" r="5" fill="#3DDC97"/>
+    <text x="20" y="56" class="m" font-size="15" fill="#CFEDE6">$ pytest --browser chromium</text>
+    <g class="pass">
+      <text x="20" y="84" class="m" font-size="15" fill="#3DDC97">✓ login flow ........ passed</text>
+      <text x="20" y="108" class="m" font-size="15" fill="#3DDC97">✓ checkout API ...... passed</text>
+      <text x="20" y="132" class="m" font-size="15" fill="#3DDC97">✓ android e2e ....... passed</text>
+    </g>
+    <rect x="296" y="120" width="10" height="16" fill="#3DDC97" class="blink"/>
+  </g>
+</svg>

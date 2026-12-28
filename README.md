@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.softwaretester.site"><img src="https://img.shields.io/badge/TestPro-softwaretester.site-0F4C4C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="TestPro website" /></a>
-  <a href="https://www.linkedin.com/in/satyajit-rout-59b082203/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/satyajitrout06/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/ISTQB-Certified%20Tester-1F6FEB?style=for-the-badge" alt="ISTQB Certified Tester" />
   <img src="https://img.shields.io/badge/Based%20in-Bengaluru-FF9933?style=for-the-badge" alt="Based in Bengaluru" />
 </p>
@@ -69,4 +69,4 @@ I test products for a living, and in my free time I build them too, mostly with 
 
 ## 📫 Let's connect
 
-Love talking about testing, automation and AI in QA. Say hi on **[LinkedIn](https://www.linkedin.com/in/satyajit-rout-59b082203/)**, or try the platform at **[softwaretester.site](https://www.softwaretester.site)**.
+Love talking about testing, automation and AI in QA. Say hi on **[LinkedIn](https://www.linkedin.com/in/satyajitrout06/)**, or try the platform at **[softwaretester.site](https://www.softwaretester.site)**.
